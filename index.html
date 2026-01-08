@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- ===== LEFT SIDEBAR NAV ===== -->
+<div class="sidebar-nav">
+  <a href="#home" data-tooltip="Home">
+    <i class="fas fa-home"></i>
+  </a>
+
+  <a href="#about" data-tooltip="About Me">
+    <i class="fas fa-user"></i>
+  </a>
+
+  <a href="#academics" data-tooltip="Academics & Achievements">
+    <i class="fas fa-graduation-cap"></i>
+  </a>
+
+  <a href="#expertise" data-tooltip="Expertise">
+    <i class="fas fa-layer-group"></i>
+  </a>
+
+  <a href="#skills" data-tooltip="Skills">
+    <i class="fas fa-code"></i>
+  </a>
+
+  <a href="#projects" data-tooltip="Projects">
+    <i class="fas fa-briefcase"></i>
+  </a>
+
+  <a href="#contact" data-tooltip="Contact">
+    <i class="fas fa-envelope"></i>
+  </a>
+</div>
+<!-- ================= HEADER ================= -->
+<header>
+  <a href="#" class="logo">
+    <i class="fas fa-code logo-icon"></i>
+    <span class="logo-text">Nishant Ranjan</span>
+  </a>
+
+  <!-- <nav>
+  <div class="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>   
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav> -->
+
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero" id="home">
+
+  <!-- LEFT CONTENT -->
+  <div class="content">
+    <h1>Nishant Ranjan</h1>
+    <h2><span class="typing-text">Frontend Developer</span></h2>
+
+    <p>
+      I am a Computer Science Engineering student with a strong foundation in programming and problem-solving.
+      I have hands-on knowledge of C, C++, Java, Python, JavaScript, and HTML.
+      I am passionate about learning new technologies and contributing to innovative projects.
+    </p>
+
+    <div class="cta-buttons">
+      <a href="#projects" class="btn btn-primary">
+        <i class="fas fa-code"></i> View Projects
+      </a>
+
+      <a href="resume.pdf" class="btn btn-secondary" target="_blank">
+        <i class="fas fa-file-pdf"></i> View Resume
+      </a>
+
+      <a href="#contact" class="btn btn-secondary">
+        <i class="fas fa-paper-plane"></i> Contact Me
+      </a>
+    </div>
+
+    <div class="social-icons">
+      <a href="https://github.com/iranjannishant-dot" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/nishant-ranjan-5546832b8/" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE (FADE BLEND) -->
+  <div class="hero-image"></div>
+
+
+</section>
+
+<!-- ================= ABOUT ME SECTION ================= -->
+<section class="about" id="about">
+  <div class="about-container">
+    <h2>About Me</h2>
+    <p>
+      As a programmer, I’m always eager to take on new and challenging projects,
+      constantly learning and exploring innovative ways to solve problems.
+      I thrive on writing efficient and creative code, pushing boundaries to
+      develop unique solutions. Hardworking and dedicated, I’m always willing
+      to put in the extra effort to debug, optimize, and refine my work.
+      I’m excited to share my projects and hope they inspire others as much as
+      they inspire me.
+    </p>
+    
+    <a href="resume.pdf" target="_blank" class="btn btn-secondary">
+  <i class="fas fa-download"></i> Download Resume
+</a>
+  </div>
+</section>
+
+<section id="academics" class="academics">
+  <h2 class="section-title">Academics & Achievements</h2>
+
+  <div class="academics-container">
+    <!-- ===== ACADEMICS ===== -->
+    <div class="academic-block">
+      <h3>Academics</h3>
+
+      <p>
+        <strong>Diploma in Computer Science & Engineering</strong><br>
+        Sant Longowal Institute of Engineering & Technology (SLIET), Punjab<br>
+        <span class="muted">3rd Year (Ongoing)</span>
+      </p>
+
+      <p>
+        <strong>Academic Performance</strong><br>
+        Maintained a <strong>CGPA above 8.0</strong> across all completed semesters.
+      </p>
+    </div>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <div class="academic-block">
+      <h3>Achievements & Certifications</h3>
+
+      <ul class="achievement-list">
+        <li>
+          📜 <strong>16-Week Course Completion – Development of Agricultural Spraying Drone</strong><br>
+          With AI & IoRT | DST-NRF Sponsored Project, SLIET (2025)
+        </li>
+
+        <li>
+          📜 <strong>Two-Week FDP cum STTP – Scientific & Technical Writing Tools</strong><br>
+          LaTeX & MS Word | SLIET (Nov 2025)
+        </li>
+
+        <li>
+          📜 <strong>Internship Completion – IoRT & Artificial Intelligence</strong><br>
+          DST-NRF Project on Crop Residue Management | SLIET (2025)
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= EXPERTISE SECTION ================= -->
+<section class="expertise" id="expertise">
+  <h2 class="section-title">My Expertise</h2>
+
+  <div class="expertise-container">
+
+    <div class="expertise-card">
+      <i class="fas fa-code"></i>
+      <h3>Web Development</h3>
+      <p>
+        I design and build responsive websites and web apps using HTML,
+        CSS, JavaScript, Tailwind CSS, and React.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fas fa-robot"></i>
+      <h3>Robotics</h3>
+      <p>
+        I work on Arduino, Raspberry Pi, motors, sensors, and automation
+        using C/C++ and Python.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fas fa-lightbulb"></i>
+      <h3>Problem Solving</h3>
+      <p>
+        I solve problems on LeetCode, CodeChef, and GFG using C++ and Python.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fas fa-chart-line"></i>
+      <h3>Data Analyst</h3>
+      <p>
+        I analyze and visualize data using Python, SQL, Pandas,
+        Matplotlib, and Power BI.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fas fa-brain"></i>
+      <h3>Machine Learning</h3>
+      <p>
+        I develop ML models using scikit-learn, TensorFlow, and PyTorch
+        for classification and regression.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fas fa-pencil-ruler"></i>
+      <h3>Creative Thinker</h3>
+      <p>
+        I approach complex problems with innovative solutions focusing
+        on scalability, efficiency, and user experience.
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- ================= SKILLS SECTION ================= -->
+<section class="skills" id="skills">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <i class="fab fa-html5"></i>
+      <h4>HTML</h4>
+      <div class="skill-bar">
+        <span style="--level: 90%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-css3-alt"></i>
+      <h4>CSS</h4>
+      <div class="skill-bar">
+        <span style="--level: 85%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-js"></i>
+      <h4>JavaScript</h4>
+      <div class="skill-bar">
+        <span style="--level: 70%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-python"></i>
+      <h4>Python</h4>
+      <div class="skill-bar">
+        <span style="--level: 75%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-microchip"></i>
+      <h4>Arduino</h4>
+      <div class="skill-bar">
+        <span style="--level: 20%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-react"></i>
+      <h4>React</h4>
+      <div class="skill-bar">
+        <span style="--level: 0%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-github"></i>
+      <h4>GitHub</h4>
+      <div class="skill-bar">
+        <span style="--level: 65%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-database"></i>
+      <h4>SQL</h4>
+      <div class="skill-bar">
+        <span style="--level: 80%"></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PROJECTS SECTION ================= -->
+<section class="projects" id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="project-card">
+      <h3>Global Currency Converter</h3>
+      <p>
+        Currency Converter web app built with HTML, CSS, and JavaScript.
+        It provides live exchange rates with real-time conversion and
+        visual currency trends.
+      </p>
+      <a href="https://github.com/iranjannishant-dot/Currency_Converter" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+    <div class="project-card">
+      <h3>ChatApp</h3>
+      <p>
+        Real-time chat application built using Node.js and Socket.io.
+      </p>
+      <a href="https://github.com/iranjannishant-dot" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+    <div class="project-card">
+      <h3>Todo List</h3>
+      <p>
+        Task management application allowing users to manage daily tasks.
+      </p>
+      <a href="https://github.com/iranjannishant-dot" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-box">
+
+    <div class="contact-item">
+      <span class="contact-tooltip">Click to send email</span>
+      <i class="fas fa-envelope"></i>
+      <div>
+        <h4>Email</h4>
+        <a href="mailto:i.ranjannishant@gmail.com">
+          i.ranjannishant@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <span class="contact-tooltip">Click to call</span>
+      <i class="fas fa-phone-alt"></i>
+      <div>
+        <h4>Mobile</h4>
+        <a href="tel:+917079707875">
+          +91 70797 07875
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+
+</body>
+</html>
